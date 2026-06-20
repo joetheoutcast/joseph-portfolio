@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<!--
+  JOSEPH MWAIBASA — PORTFOLIO SITE
+  ===================================
+  Files:
+    index.html      <- this file, the page content
+    css/style.css   <- all colors, fonts, layout, spacing
+    js/script.js    <- the small interactive bits (expand/collapse, mobile menu)
+    Joseph_Mwaibasa_Resume.docx <- the downloadable resume (keep this file
+                                    in the same folder as index.html, or
+                                    update the download links below if you
+                                    move/rename it)
+
+  To edit text on the page: find the words you want to change below and
+  type over them — most content is plain text between tags like
+  <h2>...</h2> or <p>...</p> or <li>...</li>.
+-->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Joseph Mwaibasa — IT Manager & Infrastructure Specialist</title>
+<meta name="description" content="Joseph Mwaibasa — Systems-focused IT professional specializing in enterprise infrastructure, network operations, and multi-branch systems administration.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <nav class="wrap">
+    <a href="#top" class="logo"><span class="dot"></span>J. MWAIBASA</a>
+    <div class="navlinks" id="navlinks">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#company">13 Systems</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact" class="nav-cta">Contact</a>
+    </div>
+    <button class="navtoggle" id="navtoggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" style="border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="status-pill"><span class="pulse"></span> AVAILABLE FOR OPPORTUNITIES — LILONGWE, MALAWI</div>
+      <h1>Keeping enterprise systems <span class="accent">online, secure,</span> and running without drama.</h1>
+      <p class="role">IT Manager <span>/</span> IT Infrastructure &amp; Operations Specialist</p>
+      <p class="lede">I'm Joseph — a systems-focused IT professional with 3+ years administering business-critical infrastructure across multi-branch environments. I build the boring stuff that has to never fail: backups, access controls, monitoring, uptime.</p>
+      <div class="hero-cta">
+        <a href="#experience" class="btn btn-primary">View Experience →</a>
+        <a href="Joseph_Mwaibasa_Resume.docx" download class="btn btn-outline" id="heroDownload">⬇ Download Résumé</a>
+      </div>
+
+      <div class="metrics">
+        <div class="metric"><div class="val">3+</div><div class="label">Years in IT Ops</div></div>
+        <div class="metric"><div class="val">4</div><div class="label">Roles Held</div></div>
+        <div class="metric"><div class="val">Multi</div><div class="label">Branch Environments</div></div>
+        <div class="metric"><div class="val">24/7</div><div class="label">Systems Mindset</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="wrap">
+      <div class="eyebrow">Profile</div>
+      <h2 class="section-title">Systems administration with a project manager's follow-through.</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>I support enterprise systems, end users, and digital platforms across multi-branch environments — the kind of work that's invisible when it's going well and very visible when it isn't. My job is to make sure it's always going well.</p>
+          <p>That means <strong>system configuration, technical troubleshooting, user training, and data management</strong>, plus the less glamorous discipline of documentation, backup verification, and SLA-bound incident response. I've supported business-critical applications like POS and fuel management systems where downtime has a real, immediate cost.</p>
+          <p>Outside my full-time role, I run <strong>Chris Solutions</strong>, a freelance IT consultancy where I take projects from concept through deployment — currently coordinating <strong>CropCare</strong>, an agritech system improving farmer access to advisory and productivity tools.</p>
+        </div>
+        <div class="skills-panel">
+          <h3>Core Stack</h3>
+          <div class="skill-row"><span class="name">Windows Server / OS</span><div class="bar"><i style="width:92%"></i></div></div>
+          <div class="skill-row"><span class="name">Network Config & Troubleshooting</span><div class="bar"><i style="width:90%"></i></div></div>
+          <div class="skill-row"><span class="name">User & Access Management</span><div class="bar"><i style="width:90%"></i></div></div>
+          <div class="skill-row"><span class="name">Backup & Disaster Recovery</span><div class="bar"><i style="width:88%"></i></div></div>
+          <div class="skill-row"><span class="name">SQL / Oracle</span><div class="bar"><i style="width:75%"></i></div></div>
+          <div class="skill-row"><span class="name">PHP / JS / HTML / CSS</span><div class="bar"><i style="width:65%"></i></div></div>
+          <div class="skill-row"><span class="name">CCTV & Monitoring Systems</span><div class="bar"><i style="width:80%"></i></div></div>
+          <div class="langs">
+            <span>English — Fluent</span>
+            <span>Chichewa — Fluent</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <div class="wrap">
+      <div class="eyebrow">Work Log</div>
+      <h2 class="section-title">Experience</h2>
+      <p class="section-intro">Click an entry to expand the detail. Most recent first.</p>
+
+      <div class="log">
+        <div class="log-head"><span>TIMEFRAME</span><span>ROLE</span></div>
+
+        <div class="entry open">
+          <div class="entry-row" onclick="toggleEntry(this)">
+            <div class="entry-time">SEP 2024 — NOW</div>
+            <div class="entry-main">
+              <div class="entry-title-row">
+                <span class="entry-title">IT Manager</span>
+                <span class="entry-co">Simama Group of Companies · Lilongwe</span>
+              </div>
+            </div>
+            <div class="entry-toggle">+</div>
+          </div>
+          <div class="entry-detail">
+            <ul>
+              <li>Administer and maintain business-critical systems across multiple branches, ensuring high availability and uptime</li>
+              <li>Monitor system performance (CPU, memory, disk usage) and resolve bottlenecks before they affect operations</li>
+              <li>Manage backups and enforce data protection and disaster recovery procedures</li>
+              <li>Configure user accounts, permissions, and access controls across Microsoft environments</li>
+              <li>Led implementation of a fuel management system across multiple stations</li>
+              <li>Oversaw POS deployment across all company outlets and designed a centralised control room for nationwide logistics monitoring</li>
+              <li>Manage IT assets, vendor coordination, and incident resolution within SLA</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="entry">
+          <div class="entry-row" onclick="toggleEntry(this)">
+            <div class="entry-time">JUL 2023 — SEP 2024</div>
+            <div class="entry-main">
+              <div class="entry-title-row">
+                <span class="entry-title">IT Officer</span>
+                <span class="entry-co">Simama Group of Companies · Lilongwe</span>
+              </div>
+            </div>
+            <div class="entry-toggle">+</div>
+          </div>
+          <div class="entry-detail">
+            <ul>
+              <li>Provided technical support across head office and multiple outlets, ensuring system reliability</li>
+              <li>Conducted routine maintenance, monitored backups, and verified backup integrity including offsite storage</li>
+              <li>Installed, configured, and maintained computer systems and network devices</li>
+              <li>Managed user access, domain policies, and system security controls</li>
+              <li>Supported procurement, installation, and maintenance of IT hardware and software</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="entry">
+          <div class="entry-row" onclick="toggleEntry(this)">
+            <div class="entry-time">2020 — NOW</div>
+            <div class="entry-main">
+              <div class="entry-title-row">
+                <span class="entry-title">IT Consultant &amp; Project Manager <span style="color:var(--muted); font-weight:500;">(Freelance)</span></span>
+                <span class="entry-co">Chris Solutions</span>
+              </div>
+            </div>
+            <div class="entry-toggle">+</div>
+          </div>
+          <div class="entry-detail">
+            <ul>
+              <li>Led end-to-end digital solution development for clients alongside full-time employment</li>
+              <li>Managed projects from concept and design through development and deployment</li>
+              <li>Engaged stakeholders to identify problems and design practical, scalable solutions</li>
+              <li>Currently coordinating CropCare, an agritech system improving farmer access to advisory and productivity tools</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="entry">
+          <div class="entry-row" onclick="toggleEntry(this)">
+            <div class="entry-time">DEC 2019 — JAN 2020</div>
+            <div class="entry-main">
+              <div class="entry-title-row">
+                <span class="entry-title">IT Technician</span>
+                <span class="entry-co">Rab Processor</span>
+              </div>
+            </div>
+            <div class="entry-toggle">+</div>
+          </div>
+          <div class="entry-detail">
+            <ul>
+              <li>Troubleshot company network and configured network devices and security cameras</li>
+              <li>Installed computer systems and added workstations to the corporate network</li>
+              <li>Provided system support and resolved Outlook and end-user technical issues</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPANY: 13 SYSTEMS TECHNOLOGIES -->
+  <section id="company">
+    <div class="wrap">
+      <div class="eyebrow" style="color:var(--amber);">Beyond Employment</div>
+
+      <div class="co-banner">
+        <div class="co-mark">
+          <div class="num">13</div>
+          <div class="name-block">
+            <div class="co-name">13 Systems Technologies</div>
+            <div class="co-tag">INNOVATING OPERATIONS THROUGH AUTOMATION</div>
+          </div>
+        </div>
+        <div class="co-role-badge">CO-FOUNDER &amp; OPERATIONS MANAGER</div>
+      </div>
+
+      <h2 class="section-title" style="margin-top:28px;">A company I co-founded, built to automate the operations other businesses can't afford to get wrong.</h2>
+      <p class="section-intro">13 Systems Technologies is a technology-driven company helping organizations adopt smart systems that modernize and automate business processes — improving efficiency, transparency, security, and real-time visibility across multiple industries. I co-founded it and run operations.</p>
+
+      <div class="co-cols">
+        <div class="co-block">
+          <h4>Aim</h4>
+          <p>To empower businesses and institutions by adopting and implementing smart technology systems that automate and optimize business processes using modern and emerging technologies.</p>
+        </div>
+        <div class="co-block">
+          <h4>Mission</h4>
+          <p>To deliver innovative, reliable, and scalable technology solutions that transform business operations through automation, real-time monitoring, and intelligent system integration.</p>
+        </div>
+        <div class="co-block" style="grid-column:1 / -1;">
+          <h4>Vision</h4>
+          <p>To become a leading technology systems integrator in Africa, driving digital transformation across logistics, energy, transport, agriculture, healthcare, and real estate sectors.</p>
+        </div>
+      </div>
+
+      <div class="co-statement">// Core Sectors Served</div>
+      <div class="sector-grid">
+        <div class="sector-card">
+          <div class="sec-num">01 / LOGISTICS &amp; TRANSPORT</div>
+          <h3>Fleet &amp; Cargo Visibility</h3>
+          <ul>
+            <li>Fleet tracking and monitoring systems</li>
+            <li>Wet &amp; dry cargo tracking solutions</li>
+            <li>Route optimization and dispatch systems</li>
+            <li>Cold-chain and cargo condition monitoring</li>
+            <li>Fuel usage monitoring for transport fleets</li>
+          </ul>
+        </div>
+        <div class="sector-card">
+          <div class="sec-num">02 / FUEL &amp; ENERGY</div>
+          <h3>Fuel Management &amp; Loss Prevention</h3>
+          <ul>
+            <li>Fuel Management Systems (FMS)</li>
+            <li>Fuel station automation</li>
+            <li>Tank gauging and fuel reconciliation systems</li>
+            <li>Fuel theft detection and prevention</li>
+            <li>Energy monitoring and reporting systems</li>
+          </ul>
+        </div>
+        <div class="sector-card">
+          <div class="sec-num">03 / REAL ESTATE</div>
+          <h3>Smart Building Operations</h3>
+          <ul>
+            <li>Property management systems</li>
+            <li>Smart building solutions</li>
+            <li>Access control and surveillance systems</li>
+            <li>Utility usage monitoring (water, electricity, fuel)</li>
+            <li>Digital tenant and asset management platforms</li>
+          </ul>
+        </div>
+        <div class="sector-card">
+          <div class="sec-num">04 / MEDICAL &amp; HEALTHCARE</div>
+          <h3>Health Facility Automation</h3>
+          <ul>
+            <li>Health facility system automation</li>
+            <li>Medical asset tracking</li>
+            <li>Patient record systems integration</li>
+            <li>Medical logistics and supply tracking</li>
+            <li>Secure data and infrastructure solutions</li>
+          </ul>
+        </div>
+        <div class="sector-card">
+          <div class="sec-num">05 / AGRICULTURE</div>
+          <h3>Smart Farm &amp; Supply Chain</h3>
+          <ul>
+            <li>Smart farm monitoring systems</li>
+            <li>Produce logistics and transport tracking</li>
+            <li>Grain storage monitoring systems</li>
+            <li>Cold-chain monitoring for agricultural produce</li>
+            <li>Digital farmer and supply-chain platforms</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="co-statement">// Core Services</div>
+      <div class="service-grid">
+        <div class="service-card">
+          <div class="svc-head">Smart Systems Installation &amp; Integration</div>
+          <ul>
+            <li>GPS tracking system installation</li>
+            <li>Fuel system automation and monitoring</li>
+            <li>IoT sensor deployment</li>
+            <li>System integration and customization</li>
+          </ul>
+        </div>
+        <div class="service-card">
+          <div class="svc-head">Automation &amp; Monitoring Solutions</div>
+          <ul>
+            <li>Real-time monitoring dashboards</li>
+            <li>Data analytics and reporting</li>
+            <li>Alerts and notifications</li>
+            <li>Cloud-based system management</li>
+          </ul>
+        </div>
+        <div class="service-card">
+          <div class="svc-head">Software &amp; Technology Solutions</div>
+          <ul>
+            <li>Fleet management software</li>
+            <li>Fuel and logistics platforms</li>
+            <li>Mobile and web application development</li>
+            <li>System APIs and integrations</li>
+          </ul>
+        </div>
+        <div class="service-card">
+          <div class="svc-head">Infrastructure &amp; Support</div>
+          <ul>
+            <li>Network and server setup</li>
+            <li>Cloud migration and hosting</li>
+            <li>Cybersecurity solutions</li>
+            <li>Technical support and maintenance</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="co-statement">// Key Focus Areas</div>
+      <div class="focus-grid">
+        <div class="focus-chip">Efficiency Improvement</div>
+        <div class="focus-chip">Cost Reduction</div>
+        <div class="focus-chip">Operational Transparency</div>
+        <div class="focus-chip">Security &amp; Loss Prevention</div>
+        <div class="focus-chip">Data-Driven Decision-Making</div>
+        <div class="focus-chip">Scalability &amp; Future-Ready Systems</div>
+      </div>
+
+      <div class="co-quote">"<span>Innovating Operations</span> Through Automation"</div>
+
+      <div class="co-contact-bar">
+        <div class="cc-item">
+          <div class="k">Phone</div>
+          <a class="v link" href="tel:+265992842019">0992 842 019</a><br>
+          <a class="v link" href="tel:+265888575128">0888 575 128</a>
+        </div>
+        <div class="cc-item">
+          <div class="k">Reach Joseph About 13 Systems</div>
+          <a class="v link" href="mailto:joseph2mwaibasa@gmail.com">joseph2mwaibasa@gmail.com</a>
+        </div>
+        <div class="cc-item">
+          <div class="k">Role</div>
+          <div class="v">Co-Founder &amp; Operations Manager</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="wrap">
+      <div class="eyebrow">Selected Work</div>
+      <h2 class="section-title">Projects &amp; Implementations</h2>
+
+      <div class="projects-grid">
+        <div class="project-card">
+          <span class="project-tag">Infrastructure</span>
+          <h3>Fuel Management System Rollout</h3>
+          <p>Led implementation across multiple stations, replacing manual tracking with a system that improved operational monitoring and gave management real data to make decisions with.</p>
+          <div class="project-stack"><span>Systems Integration</span><span>Monitoring</span></div>
+        </div>
+        <div class="project-card">
+          <span class="project-tag">Retail Systems</span>
+          <h3>POS Deployment, All Outlets</h3>
+          <p>Oversaw point-of-sale deployment company-wide, standardising transaction handling and giving every outlet the same reliable, supportable setup.</p>
+          <div class="project-stack"><span>POS</span><span>Rollout</span><span>Training</span></div>
+        </div>
+        <div class="project-card">
+          <span class="project-tag">Operations</span>
+          <h3>Centralised Control Room</h3>
+          <p>Designed and set up a control room for real-time monitoring of nationwide logistics operations — turning scattered branch-level visibility into one dashboard.</p>
+          <div class="project-stack"><span>CCTV</span><span>Monitoring</span><span>Design</span></div>
+        </div>
+        <div class="project-card">
+          <span class="project-tag">Agritech</span>
+          <h3>CropCare</h3>
+          <p>Currently coordinating development of an agritech system that improves farmer access to advisory services and productivity tools, via Chris Solutions.</p>
+          <div class="project-stack"><span>PHP</span><span>In Progress</span></div>
+        </div>
+        <div class="project-card">
+          <span class="project-tag">Security</span>
+          <h3>Network &amp; CCTV Configuration</h3>
+          <p>Troubleshot and configured corporate networks and security camera systems, adding new workstations safely into existing infrastructure.</p>
+          <div class="project-stack"><span>Networking</span><span>CCTV</span></div>
+        </div>
+        <div class="project-card">
+          <span class="project-tag">Governance</span>
+          <h3>Access &amp; Backup Discipline</h3>
+          <p>Built and maintained domain policies, access controls, and offsite backup verification — the unglamorous systems that prevent the worst day of someone's career.</p>
+          <div class="project-stack"><span>Security</span><span>Backup/DR</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education">
+    <div class="wrap">
+      <div class="eyebrow">Background</div>
+      <h2 class="section-title">Education</h2>
+      <div class="edu-grid">
+        <div class="edu-card">
+          <div class="yr">2022 — 2023</div>
+          <h3>BSc (Hons) Computing</h3>
+          <div class="school">University of Greenwich</div>
+          <span class="grade">Upper Second Class</span>
+        </div>
+        <div class="edu-card">
+          <div class="yr">2018 — 2021</div>
+          <h3>Advanced Diploma, Business Information Technology</h3>
+          <div class="school">NACIT</div>
+          <span class="grade">Diploma in Business Information Technology</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESUME DOWNLOAD -->
+  <section id="resume">
+    <div class="wrap">
+      <div class="eyebrow">Documentation</div>
+      <h2 class="section-title">Get the full record</h2>
+      <div class="resume-cta">
+        <div class="resume-cta-text">
+          <h3>Download my résumé</h3>
+          <p>Same content, portable format — the .docx version of everything on this page, ready to forward or print.</p>
+        </div>
+        <a href="Joseph_Mwaibasa_Resume.docx" download class="btn btn-primary" style="white-space:nowrap;">⬇ Download .DOCX</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" style="border-bottom:none;">
+    <div class="wrap">
+      <div class="eyebrow">Get In Touch</div>
+      <h2 class="section-title">Let's talk systems.</h2>
+      <p class="section-intro">Open to IT management, infrastructure, and systems administration roles. Reach out directly.</p>
+
+      <div class="contact-grid">
+        <div class="contact-card">
+          <span class="k">Phone</span>
+          <a class="v link" href="tel:+265992842019">+265 992 842 019</a>
+          <a class="v link" href="tel:+265885565631" style="font-size:13px; color:var(--muted);">+265 885 565 631</a>
+        </div>
+        <div class="contact-card">
+          <span class="k">Email</span>
+          <a class="v link" href="mailto:joseph2mwaibasa@gmail.com">joseph2mwaibasa@gmail.com</a>
+        </div>
+        <div class="contact-card">
+          <span class="k">LinkedIn</span>
+          <a class="v link" href="https://www.linkedin.com/in/joseph-mwaibasa-92b188249" target="_blank" rel="noopener">linkedin.com/in/joseph-mwaibasa</a>
+        </div>
+      </div>
+
+      <div class="eyebrow" style="margin-top:56px;">References</div>
+      <div class="refs">
+        <div class="ref-card">
+          <div class="name">Aaron Kachilonda</div>
+          <div class="role">Head of HR, Simama Group of Companies</div>
+          <div class="reach">Aaron@simamatpt.com<br>0992 489 387</div>
+        </div>
+        <div class="ref-card">
+          <div class="name">Blessings Chitenje</div>
+          <div class="role">Rab Processor Limited</div>
+          <div class="reach">chitenjeb@gmail.com<br>0888 575 128</div>
+        </div>
+        <div class="ref-card">
+          <div class="name">Wanangwa Mkandawire</div>
+          <div class="role">Managing Director, 4G Tech Systems</div>
+          <div class="reach">mkandawirewanangwa@gmail.com<br>0888 882 883</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>JOSEPH MWAIBASA · BUILT FOR UPTIME · LILONGWE, MALAWI</p>
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
